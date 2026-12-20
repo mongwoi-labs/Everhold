@@ -1,0 +1,67 @@
+Everhold
+PROPRIETARY USE TERMS AND COPYRIGHT NOTICE
+
+Copyright © 2026 the respective rights holders. All rights reserved.
+
+What these terms cover
+
+These terms apply only to original, copyrightable material whose rights
+the project owner holds or is authorized to license on these terms.
+This can include source code, original text, lessons, exercises, images,
+recordings, interface artwork and documentation. These terms apply from
+the revision that first publishes this notice.
+
+This reservation applies only to new, independent project-owned works
+outside the scope of the open licenses, where expressly designated as
+proprietary. It imposes no additional restrictions on the core software
+or any work covered by AGPL-3.0-or-later. The protocol specification
+retains its CC BY 4.0 terms. See LICENSE for the project grants.
+
+Permitted use
+
+You may visit and link to the official site and use its features as
+offered, including normal browser loading, temporary caching and any
+offline mode provided by the project. You may keep your own records,
+notes and exports. Files expressly offered for download may be used
+for their stated purposes. Authorized maintainers and service providers
+may make the technical copies necessary to test, back up, deploy and
+operate the official project within their authorization.
+
+Copying and redistribution prohibited
+
+Except as allowed here or by applicable law, prior written permission
+from the relevant rights holder is required to do any of the following
+with the covered material, whether for payment or free of charge.
+
+- Copy, reproduce, publish, distribute, share or mirror it in whole
+  or in part.
+- Modify, translate, adapt, rebrand or incorporate it into another
+  application, course, collection, dataset or derivative work.
+- Sell, rent, sublicense, commercially exploit or host a replica of it.
+- Extract it in bulk, including for model training or resale.
+- Remove ownership notices from copies or misrepresent authorship.
+
+Public access, attribution and payment for access do not by themselves
+grant permission to reuse the covered material. No trademark rights or
+permission to imply endorsement are granted.
+
+Rights preserved
+
+These terms do not revoke earlier grants, change third-party or
+contributor rights, or restrict material available under another
+applicable license. Third-party software, data, fonts, media and works
+retain their own terms and attribution requirements. Users retain their
+rights in their own work. Public-domain material, facts, ideas and
+independent creations remain outside these restrictions.
+
+GitHub's applicable Terms of Service, including viewing and forking
+public repositories on GitHub, remain unaffected. Nothing here limits
+statutory exceptions such as fair use or fair dealing, or any right
+that cannot be excluded by law.
+
+For other uses, request written permission from the relevant rights
+holder through the project maintainer at https://github.com/mongwoi-labs.
+Silence or acknowledgment is not permission.
+
+To the extent permitted by law, the material is provided as is without
+warranties of accuracy, availability or fitness for a particular purpose.
