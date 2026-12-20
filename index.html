@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Everhold — If you cannot act, your life still can</title>
   <meta name="description" content="Everhold is the open-source Human Continuity platform: guardians, responsibilities, playbooks, staged disclosure, Emergency Passport, and audit history.">
-  <meta name="everhold-release" content="0.9.8">
+  <meta name="everhold-release" content="0.9.9">
   <meta name="theme-color" content="#f5f5ef">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'">
-  <link rel="icon" href="assets/img/icon.svg?v=098" type="image/svg+xml">
-  <link rel="manifest" href="manifest.webmanifest?v=098">
-  <link rel="stylesheet" href="assets/css/styles.css?v=098">
+  <link rel="icon" href="assets/img/icon.svg?v=099" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest?v=099">
+  <link rel="stylesheet" href="assets/css/styles.css?v=099">
 </head>
 <body class="light">
   <a class="skip-link" href="#app" data-i18n="skip">Skip to Everhold app</a>
   <header class="topbar">
     <a class="brand" href="#dashboard" aria-label="Everhold home">
-      <span class="brand-mark"><img src="assets/img/icon.svg?v=098" alt="" width="42" height="42"></span>
+      <span class="brand-mark"><img src="assets/img/icon.svg?v=099" alt="" width="42" height="42"></span>
       <span><strong>Everhold</strong><small data-i18n="tagline">Human Continuity</small></span>
     </a>
     <nav class="topnav" aria-label="Primary">
@@ -68,9 +68,9 @@
       </div>
 
       <div class="hero-aside">
-        <img class="hero-mark" src="assets/img/logo-mark.svg?v=098" alt="" width="520" height="520" aria-hidden="true">
+        <img class="hero-mark" src="assets/img/logo-mark.svg?v=099" alt="" width="520" height="520" aria-hidden="true">
         <aside class="readiness-card" aria-label="Task progress">
-        <div id="readinessLocked" class="readiness-locked"><div class="locked-orbit" aria-hidden="true"><img src="assets/img/logo-mark.svg?v=098" alt="" width="120" height="120"></div><p class="eyebrow">YOUR PRIVATE WORKSPACE</p><h2>Start with what matters.</h2><p>Your planning progress is visible only after you open your local vault. New plans begin empty; you decide what to record.</p><button id="openReadinessVault" class="primary" type="button">Open vault</button></div><div id="readinessDetails" hidden><div class="readiness-head"><p class="sr-only" data-i18n="readinessBoard">Your planning progress</p>
+        <div id="readinessLocked" class="readiness-locked"><div class="locked-orbit" aria-hidden="true"><img src="assets/img/logo-mark.svg?v=099" alt="" width="120" height="120"></div><p class="eyebrow">YOUR PRIVATE WORKSPACE</p><h2>Start with what matters.</h2><p>Your planning progress is visible only after you open your local vault. New plans begin empty; you decide what to record.</p><button id="openReadinessVault" class="primary" type="button">Open vault</button></div><div id="readinessDetails" hidden><div class="readiness-head"><p class="sr-only" data-i18n="readinessBoard">Your planning progress</p>
           <div>
             <p class="eyebrow">Task progress</p>
             <h2 id="readinessTitle"><span id="readinessScore">0</span>% <span>tasks completed</span></h2>
@@ -237,7 +237,7 @@
 </form>
         <article class="passport" id="passportCard" aria-label="Emergency Passport preview">
           <div class="passport-top">
-            <img src="assets/img/icon.svg?v=098" alt="" width="42" height="42">
+            <img src="assets/img/icon.svg?v=099" alt="" width="42" height="42">
             <div><strong data-i18n="passportTitle">Everhold Emergency Passport</strong><small data-i18n="passportSubtitle">Local reference only</small></div>
             <span class="passport-version" id="passportVersion">v1</span>
           </div>
@@ -278,10 +278,10 @@
   </main>
 
   <footer>
-    <span class="footer-brand"><img src="assets/img/logo-mark.svg?v=098" alt="" width="28" height="28"><strong>Everhold</strong></span>
+    <span class="footer-brand"><img src="assets/img/logo-mark.svg?v=099" alt="" width="28" height="28"><strong>Everhold</strong></span>
     <span data-i18n="footerMission">Hold what matters. Protect who depends on you. Continue with dignity.</span>
     <span data-i18n="footerLimit">Local vault candidate — independent review pending; not legal, medical or emergency advice.</span>
-  <span class="release-label">v0.9.8 · Handover · Local workspace</span>
+  <span class="release-label">v0.9.9 · Quantum · Local workspace</span>
   </footer>
 
   
@@ -367,6 +367,6 @@
   <dialog id="rekeyDialog" aria-labelledby="rekeyTitle"><form id="rekeyForm" method="dialog" class="dialog-form"><h2 id="rekeyTitle" data-i18n="changePassphrase">Change vault passphrase</h2><p class="microcopy" data-i18n="rekeyHelp">Create an encrypted backup first. This changes the current vault only; previous backups still require their original passphrases. A forgotten passphrase cannot be recovered.</p><label for="rekeyOld" data-i18n="rekeyOld">Current passphrase</label><input id="rekeyOld" type="password" required minlength="14" maxlength="1024" autocomplete="current-password"><label for="rekeyNew" data-i18n="rekeyNew">New passphrase</label><input id="rekeyNew" type="password" required minlength="14" maxlength="1024" autocomplete="new-password"><label for="rekeyConfirm" data-i18n="rekeyConfirm">Repeat new passphrase</label><input id="rekeyConfirm" type="password" required minlength="14" maxlength="1024" autocomplete="new-password"><p id="rekeyMessage" role="status" aria-live="polite"></p><div class="dialog-actions"><button id="rekeyCancel" class="ghost" type="button" data-i18n="cancel">Cancel</button><button id="rekeySubmit" class="primary" type="submit" data-i18n="changePassphrase">Change vault passphrase</button></div></form></dialog><div class="toast" id="toast" role="status" aria-live="polite"></div>
   <dialog id="languageDialog" class="language-dialog" aria-labelledby="languageTitle"><div class="language-header"><div><h2 id="languageTitle" data-i18n="languageTitle">Choose your language</h2><p data-i18n="languageHelp">32 language choices. Search by native name. Additional language packs cover navigation, common controls and key form labels; untranslated guidance remains in English.</p></div><form method="dialog"><button class="ghost compact" aria-label="Close language picker" type="submit">×</button></form></div><label><span data-i18n="languageSearch">Search languages</span><input type="search" id="languageSearch" autocomplete="off" placeholder="English, 日本語, العربية…"></label><div id="languageList" class="language-grid"></div><label class="system-option"><input type="checkbox" id="systemTheme"><span data-i18n="themeSystem">System</span></label><p id="languageEmpty" hidden role="status">No matching language.</p></dialog>
 <dialog id="vaultDialog" class="vault-dialog" aria-labelledby="vaultTitle"><form id="vaultForm" method="dialog"><div class="vault-dialog-head"><div><p class="eyebrow">EVERHOLD · PRIVATE WORKSPACE</p><h2 id="vaultTitle">Open your local vault</h2></div><button class="ghost compact" id="closeVault" type="button" aria-label="Close vault dialog">×</button></div><p id="vaultDescription">Create an encrypted local plan on this device.</p><p class="vault-warning">Independent security review is pending. Do not store sensitive personal, medical, financial, identity or access information. A lost passphrase cannot be recovered.</p><label for="vaultPassphrase">Vault passphrase</label><input id="vaultPassphrase" type="password" minlength="14" maxlength="1024" autocomplete="current-password" required><label id="vaultConfirmLabel" for="vaultConfirm">Repeat passphrase</label><input id="vaultConfirm" type="password" minlength="14" maxlength="1024" autocomplete="new-password"><div id="legacyNotice" hidden><p>Older unencrypted records are present. They are not automatically imported or deleted.</p><label class="legacy-choice"><input id="migrateLegacy" type="checkbox"> Migrate previous non-sensitive records only; review every detail and all consent records. Older copies remain unencrypted until explicitly removed.</label></div><label class="vault-restore">Restore encrypted backup (optional)<input id="vaultRestoreFile" type="file" accept=".json,application/json"></label><p class="microcopy">A backup requires its original passphrase. Restoring over an existing vault requires confirmation.</p><p id="vaultMessage" role="status" aria-live="polite"></p><button class="primary" id="vaultSubmit" type="submit">Open vault</button><a href="docs/overview.html">Learn about Everhold and its limits</a></form></dialog>
-<script type="module" src="assets/js/app.js?v=098"></script>
+<script type="module" src="assets/js/app.js?v=099"></script>
 </body>
 </html>

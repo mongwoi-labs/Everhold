@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.9.9 — Quantum
+- Add experimental recipient-bound native hybrid ML-KEM-768/X25519 encrypted packages using AES-256-GCM and ML-DSA-65 signatures; no algorithm downgrade. Verify independent public-key fingerprints before encryption or decryption.
+- Add mandatory native crypto test workflow, threat model and compatibility gates. Public vault format remains unchanged; no live E2EE sharing or sensitive-data approval.
+
+
 ## v0.9.8 — Handover
 - Add participant-controlled handover request, acknowledgment, return and cancellation in Go and PostgreSQL, plus typed transport and staging UI.
 - Require active accepted consent, cancel outstanding handovers atomically on revocation, and add database, API and browser regression coverage. No duty transfer, private-data sharing or notifications are enabled.

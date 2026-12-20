@@ -40,3 +40,6 @@ Staging-only Guardian Circle component, actual Bridge API calls, explicit confir
 A PostgreSQL-backed handover coordination lifecycle with participant-specific transitions, expiry and atomic cancellation upon consent revocation is implemented for staging validation. It does not transfer legal authority, share data, or deliver notifications. Identity, live host, interface, independent review and real user testing remain gates.
 
 Handover typed transport and staging-only interface have been added, with browser interaction and negative-path tests. Real delivery, verified login, hosted database, data-sharing review and independent accessibility/security reviews are still outstanding.
+
+## Quantum progress
+Native hybrid post-quantum single-recipient package sealing/opening and signature verification are implemented outside the public web root. Existing AES-256-GCM vault remains compatible. Native-runtime testing and independent protocol review, durable key management, trusted key directory, device enrollment/revocation, replay resistance and live integration remain release gates. See [PQC security](PQC_SECURITY.md).

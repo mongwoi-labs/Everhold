@@ -1,0 +1,25 @@
+name: Everhold native post-quantum validation
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  native-pqc:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout tested revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEST_SHA: ${{ github.sha }}
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch --depth=1 origin "$TEST_SHA"
+          git checkout --detach FETCH_HEAD
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26.11.1'
+      - name: Execute native hybrid encryption and signature tests
+        run: node --test tests/pqc-native.mjs

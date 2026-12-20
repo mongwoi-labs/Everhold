@@ -36,7 +36,7 @@ Everhold is an open-source initiative to make continuity planning more accessibl
 Responsive interface · Light and dark appearance · 32 language choices (partial localization) · Offline-capable application shell.
 
 > [!IMPORTANT]
-> **v0.9.8 · Handover — local encrypted workspace candidate.** Use non-sensitive information only. Independent security review is outstanding. The public app has no accounts, verified guardian access, cloud synchronization or emergency notifications. Everhold is not an emergency service or a substitute for legal or medical professionals.
+> **v0.9.9 · Quantum — local encrypted workspace candidate.** Use non-sensitive information only. Independent security review is outstanding. The public app has no accounts, verified guardian access, cloud synchronization or emergency notifications. Everhold is not an emergency service or a substitute for legal or medical professionals.
 
 ## Architecture
 
@@ -95,3 +95,6 @@ Core software: [AGPL-3.0-or-later](LICENSE). Draft protocol specification: CC BY
 *We cannot control every interruption in life. We can choose to prepare for one another.*
 
 </div>
+
+### Post-quantum development
+An experimental native WebCrypto hybrid encrypted-package module combines ML-KEM-768 + X25519, AES-256-GCM and ML-DSA-65. It is **not enabled on the public site** and is not independently reviewed. See [PQC security and limitations](docs/PQC_SECURITY.md). Existing encrypted backups remain compatible.

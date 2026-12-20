@@ -12,3 +12,6 @@ Refresh is explicit. The UI handles incoming/outgoing requests, read-only sessio
 
 ## Handover interface
 Import mountHandover from handover.js and reuse guardian.css. It accepts the verified host session and Bridge client. It displays participant-specific actions, requires confirmation, and disables stale actions on failure. Use separate root elements for Guardian and Handover components; dispose both on sign-out. The UI records acknowledgment/return only and does not send notifications or grant authority. This component is excluded from public hosting.
+
+## Experimental post-quantum package module
+`quantum.js` exposes `createIdentity()`. Its returned object contains a public-key bundle and SHA-512 fingerprint plus seal/open/dispose operations. Private key handles are nonextractable and held in memory only. Verify each participant's fingerprint independently, exchange only public bundles and encrypted packages, and keep the recipient session alive until opening. Do not use real records. No hosted integration, replay prevention or key recovery is included. See [PQC security](../docs/PQC_SECURITY.md).

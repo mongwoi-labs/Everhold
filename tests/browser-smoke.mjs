@@ -19,7 +19,7 @@ const browser=await chromium.launch({headless:true});try{
  // Verify the new public content remains visible without a scroll animation.
  assert.equal(await page.locator('.atlas-use-card').count(),6);assert.equal(await page.locator('.atlas-doc-card').count(),3);
  assert.equal(await page.locator('.atlas-use').evaluate(el=>getComputedStyle(el).opacity),'1');assert.equal(await page.locator('.atlas-community').evaluate(el=>getComputedStyle(el).opacity),'1');
- assert.equal(await page.locator('meta[name="everhold-release"]').getAttribute('content'),'0.9.8');
+ assert.equal(await page.locator('meta[name="everhold-release"]').getAttribute('content'),'0.9.9');
  // Capture non-sensitive public layout evidence at all three breakpoints.
  for(const [name,width,height] of [['desktop',1440,900],['tablet',768,1024],['mobile',390,844]]){
    await page.setViewportSize({width,height});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),name+' horizontal overflow');

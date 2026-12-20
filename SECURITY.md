@@ -65,3 +65,6 @@ see [docs/SECURITY.md](docs/SECURITY.md) and
 
 ## Compass candidate boundaries
 Do not store real identity, medical, financial, access or private contact information. Public reference card inputs are limited to a role label, language, general instructions and review date; legacy encrypted records may still contain older fields. A local expiry record is not actual consent enforcement. Report failures in encrypted storage, recovery and access controls privately. Independent security review and live-provider integration remain mandatory before a shared production service.
+
+## Experimental post-quantum packages
+The staging-only package module uses native MLKEM768-X25519, AES-256-GCM and ML-DSA-65. It is not a reviewed E2EE service, a standardized HPKE/MLS protocol or a FIPS-validated implementation. No sensitive data; no fallback to weaker encryption. See [PQC security and threat model](docs/PQC_SECURITY.md).
