@@ -1,6 +1,6 @@
 # Everhold Architecture
 
-> **v0.8.0 Sanctuary local vault candidate:** New plan records and exported backups are encrypted in the browser using AES-256-GCM and a passphrase-derived PBKDF2-SHA256 key (600,000 iterations). The passphrase is not transmitted to a server and cannot be recovered by Everhold. An unlocked browser, compromised device, malicious software update, weak passphrase or access to printed material can still expose information. Older plaintext records are not silently imported or removed. No accounts, verified guardian collaboration, notifications or live activation are provided. Prior example insertion and simulation controls are removed. Independent security review is outstanding: do not store sensitive personal, medical, financial, identity or access information.
+> **Current public release: v0.9.8 Handover.** The public browser workspace uses passphrase-encrypted local planning records and encrypted backups. It has no production accounts, cloud synchronization, verified guardian access, invitation delivery, emergency notifications or live activation. The Go service, PostgreSQL adapter, consent coordination and handover endpoints are development/staging candidates, not connected to the public app. Independent security, privacy, accessibility and legal reviews remain outstanding. Use non-sensitive information only.
 
 This document separates two things that must never be confused: the
 **v0.2.0 demo architecture that exists today**, and the **production
@@ -25,7 +25,7 @@ sensitive data could be trusted to it.
   locally (see [ACTIVATION.md](ACTIVATION.md)) and sends nothing to anyone.
 - **Import/export** is plain JSON, unencrypted, under the user's control.
   Delete removes local data; undo restores recent local changes.
-- **Interface:** responsive English/Bangla UI with a completely dark signature appearance, and an
+- **Interface:** responsive English/Bangla UI with light and dark appearance options, and an
   offline-capable PWA shell. Accessibility approach is documented in
   [ACCESSIBILITY.md](ACCESSIBILITY.md); language approach in
   [LOCALIZATION.md](LOCALIZATION.md).
