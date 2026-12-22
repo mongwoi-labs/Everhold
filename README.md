@@ -82,7 +82,7 @@ Please use fictional information in tests and report vulnerabilities privately t
 
 ## Project resources
 
-[Roadmap](docs/ROADMAP.md) · [Privacy](PRIVACY.md) · [Threat model](docs/THREAT_MODEL.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Changelog](CHANGELOG.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+[Product direction](docs/PRODUCT_DIRECTION.md) · [Roadmap](docs/ROADMAP.md) · [Privacy](PRIVACY.md) · [Threat model](docs/THREAT_MODEL.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Changelog](CHANGELOG.md) · [Code of conduct](CODE_OF_CONDUCT.md)
 
 Core software: [AGPL-3.0-or-later](LICENSE). Draft protocol specification: CC BY 4.0, unless otherwise stated.
 
